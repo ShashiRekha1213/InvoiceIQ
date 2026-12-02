@@ -1,0 +1,25 @@
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded invoices
+uploads/
+
+# Logs
+*.log
+
+# Streamlit config
+.streamlit/config.toml

@@ -1,0 +1,7 @@
+vendor,status,terms_days,contact_email
+Acme Supplies Ltd,approved,30,ap@acme-supplies.example
+Globex Logistics,approved,45,billing@globex.example
+Initech Services,approved,30,accounts@initech.example
+Umbrella Industrial Co,approved,60,ar@umbrella-industrial.example
+Hooli Cloud Inc,approved,30,invoices@hooli.example
+Shady Traders Co,blocked,0,sales@shady-traders.example

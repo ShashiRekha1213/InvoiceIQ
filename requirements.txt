@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas
+numpy
+pdfplumber
+reportlab
+pillow
+pytesseract
+anthropic
+python-dotenv
+pytest

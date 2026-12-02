@@ -1,0 +1,42 @@
+{
+  "m01_blurred_medium.pdf": {
+    "vendor": "Acme Supplies Ltd",
+    "invoice_no": "INV-2201",
+    "date": "2026-11-19",
+    "po": "PO-5007",
+    "currency": "USD",
+    "total": 2200.0
+  },
+  "m02_blurred_heavy.pdf": {
+    "vendor": "Globex Logistics",
+    "invoice_no": "GL-310",
+    "date": "2026-11-22",
+    "po": "PO-5002",
+    "currency": "USD",
+    "total": 2000.0
+  },
+  "m03_phone_photo.pdf": {
+    "vendor": "Initech Services",
+    "invoice_no": "IN-955",
+    "date": "2026-11-24",
+    "po": "PO-5008",
+    "currency": "USD",
+    "total": 1300.0
+  },
+  "m04_fax_copy.pdf": {
+    "vendor": "Umbrella Industrial Co",
+    "invoice_no": "UM-330",
+    "date": "2026-11-25",
+    "po": "PO-5004",
+    "currency": "USD",
+    "total": 5500.0
+  },
+  "m05_stamped_paid.pdf": {
+    "vendor": "Acme Supplies Ltd",
+    "invoice_no": "INV-2215",
+    "date": "2026-11-27",
+    "po": "PO-5007",
+    "currency": "USD",
+    "total": 1650.0
+  }
+}

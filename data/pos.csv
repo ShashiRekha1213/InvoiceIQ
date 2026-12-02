@@ -1,0 +1,9 @@
+po_number,vendor,amount,currency,status,description
+PO-5001,Acme Supplies Ltd,1050.0,USD,open,Widgets and shipping
+PO-5002,Globex Logistics,10000.0,USD,open,Freight services Q4
+PO-5003,Initech Services,2500.0,USD,open,Consulting retainer
+PO-5004,Umbrella Industrial Co,7800.0,USD,open,Industrial parts
+PO-5005,Hooli Cloud Inc,4200.0,USD,open,Cloud hosting
+PO-5006,Acme Supplies Ltd,600.0,USD,closed,Office supplies (fully received)
+PO-5007,Acme Supplies Ltd,4400.0,USD,open,Packaging materials
+PO-5008,Initech Services,1500.0,USD,open,Training workshop
